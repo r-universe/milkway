@@ -8,3 +8,7 @@
 [submodule "rpic"]
 	path = rpic
 	url = https://github.com/milkway/rpic-r
+[submodule "spice"]
+	path = spice
+	url = https://github.com/milkway/dune
+	subdir = r
